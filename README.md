@@ -1,5 +1,9 @@
 # repo14
-excuse 
+
+excuse
 us
 no
 imk
+ok
+sorry
+
